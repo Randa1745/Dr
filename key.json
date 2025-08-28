@@ -1,0 +1,18 @@
+{
+  "h1": {"expired":"1h", "password":"pass1"},
+  "h2": {"expired":"2h", "password":"pass2"},
+  "h3": {"expired":"3h", "password":"pass3"},
+  "h4": {"expired":"4h", "password":"pass4"},
+  "h5": {"expired":"5h", "password":"pass5"},
+
+  "w1": {"expired":"1w", "password":"week1"},
+  "w2": {"expired":"2w", "password":"week2"},
+  "w3": {"expired":"3w", "password":"week3"},
+
+  "b1": {"expired":"1b", "password":"bulan1"},
+  "b2": {"expired":"2b", "password":"bulan2"},
+
+  "t1": {"expired":"1t", "password":"tahun1"},
+  "t2": {"expired":"2t", "password":"tahun2"},
+  "t100": {"expired":"100t", "password":"tahun100"}
+}
